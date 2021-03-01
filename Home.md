@@ -77,7 +77,9 @@
 ![](https://github.com/Teruyoshi-Matsushima/RedHatOpenShift-seminar/blob/master/images/wiki/prework/19.png)
 
 5. OpenShiftのWebUIへログインします。
+
 ◆Username：developer
+
 ◆Password：developer
 
 ![](https://github.com/Teruyoshi-Matsushima/RedHatOpenShift-seminar/blob/master/images/wiki/prework/20.png)
