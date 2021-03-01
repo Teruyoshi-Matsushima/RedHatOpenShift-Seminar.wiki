@@ -1,1 +1,5 @@
-Teruyoshi Matsushima edited this page 22 minutes ago · 3 revisions
+Welcome to the openshift-seminar wiki!
+
+## 目次
+
+
